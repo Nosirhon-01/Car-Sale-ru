@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Market — Купите автомобиль дешевле на 60%</title>
+  <meta name="description" content="Привезем автомобиль под ключ со всеми документами. Подбор под любой запрос БЕСПЛАТНО." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./output.css" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+    .float { animation: float 4s ease-in-out infinite; }
+    .modal-overlay { transition: opacity .3s; }
+    .modal-box { transition: transform .3s; }
+    .toast { transition: opacity .4s, transform .4s; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 h-[72px] flex items-center justify-between gap-6">
+
+
+      <div class="flex items-center gap-10">
+        <a href="#">
+          <img src="./images/logo.png" alt="Logo" class="w-12 h-12 object-contain hover:scale-105 transition-transform" />
+        </a>
+        <nav class="hidden lg:flex items-center gap-7">
+          <a href="#about"      class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">О нас</a>
+          <a href="#services"   class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">Услуги</a>
+          <a href="#how"        class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">Как купить</a>
+          <a href="#advantages" class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">Преимущества</a>
+          <a href="#reviews"    class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">Отзывы</a>
+          <a href="#contacts"   class="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors">Контакты</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-4 shrink-0">
+        <img src="./images/socials.png" alt="Socials" class="w-[90px] object-contain" />
+        <div class="flex flex-col text-right text-sm font-semibold leading-5">
+          <a href="tel:+78352675252" class="hover:text-red-600 transition-colors">+7 (8352) 67-52-52</a>
+          <a href="tel:+79279971242" class="hover:text-red-600 transition-colors">+7 (927) 997-12-42</a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <section id="about" class="max-w-6xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center justify-between gap-12">
+    <div class="max-w-lg">
+      <h1 class="text-5xl font-extrabold leading-tight mb-5 text-gray-900">
+        Купите автомобиль<br />дешевле на 60%*
+      </h1>
+      <p class="text-gray-500 text-base leading-relaxed mb-8">
+        Привезем автомобиль под ключ со всеми документами.<br />
+        Подбор автомобиля под любой запрос <strong class="text-gray-800">БЕСПЛАТНО</strong>
+      </p>
+      <button id="hero-cta"
+        class="bg-red-600 hover:bg-red-700 active:scale-95 text-white font-semibold text-sm px-9 py-4 rounded-lg shadow-lg shadow-red-200 transition-all cursor-pointer">
+        Оставить заявку
+      </button>
+    </div>
+    <img src="./images/car.png" alt="Автомобиль" class="w-full max-w-[520px] float" />
+  </section>
+
+  <section id="services" class="bg-gray-50 py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-extrabold text-gray-900 mb-4 leading-tight">
+        Поможем вам выгодно купить и привезти<br />автомобиль в любую точку России
+      </h2>
+      <p class="text-gray-500 mb-8">Предлагаем Вам купить автомобиль дешевле и лучше, но за тот же бюджет</p>
+      <button id="services-cta"
+        class="bg-red-600 hover:bg-red-700 active:scale-95 text-white font-semibold text-sm px-9 py-4 rounded-lg shadow-lg shadow-red-200 transition-all cursor-pointer">
+        Оставить заявку
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14 text-left">
+
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all relative overflow-hidden min-h-[200px] flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">С пробегом</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Предлагаем купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+            </p>
+          </div>
+          <img src="./images/key.png" alt="Ключи" class="absolute bottom-4 right-4 w-[80px] object-contain opacity-90" />
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all relative overflow-hidden min-h-[200px] flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Новые</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Предлагаем Вам купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+            </p>
+          </div>
+          <img src="./images/ferari.png" alt="Феррари" class="absolute bottom-4 right-4 w-[80px] object-contain opacity-90" />
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all relative overflow-hidden min-h-[200px] flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Под ваш бюджет</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Предлагаем Вам купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+            </p>
+          </div>
+          <img src="./images/financce.png" alt="Финансы" class="absolute bottom-4 right-4 w-[80px] object-contain opacity-90" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="py-20 text-center">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold text-gray-900 mb-4">Как купить автомобиль?</h2>
+      <p class="text-gray-500 mb-14">Простые шаги для получения вашего идеального автомобиля</p>
+
+      <div class="flex flex-col md:flex-row items-start justify-center gap-0 flex-wrap">
+
+        <div class="bg-white border-2 border-gray-100 hover:border-red-500 hover:shadow-lg transition-all rounded-2xl p-8 max-w-[250px] text-center">
+          <div class="w-12 h-12 bg-red-600 text-white text-xl font-extrabold rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-bold text-base mb-2">Оставьте заявку</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Заполните форму — мы ответим в течение 30 минут</p>
+        </div>
+
+        <div class="text-3xl text-gray-300 px-3 mt-10 hidden md:block">→</div>
+
+        <div class="bg-white border-2 border-gray-100 hover:border-red-500 hover:shadow-lg transition-all rounded-2xl p-8 max-w-[250px] text-center">
+          <div class="w-12 h-12 bg-red-600 text-white text-xl font-extrabold rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-bold text-base mb-2">Подбор автомобиля</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Менеджер подберёт варианты под ваши требования</p>
+        </div>
+
+        <div class="text-3xl text-gray-300 px-3 mt-10 hidden md:block">→</div>
+
+        <div class="bg-white border-2 border-gray-100 hover:border-red-500 hover:shadow-lg transition-all rounded-2xl p-8 max-w-[250px] text-center">
+          <div class="w-12 h-12 bg-red-600 text-white text-xl font-extrabold rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-bold text-base mb-2">Проверка и покупка</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Проверяем историю, оформляем документы и доставляем</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" class="bg-gray-50 py-20 text-center">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold text-gray-900 mb-14">Наши преимущества</h2>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition-all">
+          <div class="text-4xl mb-4">🚗</div>
+          <h3 class="font-bold text-base mb-2">Огромный выбор</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Более 10 000 автомобилей в базе по всей России и СНГ</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition-all">
+          <div class="text-4xl mb-4">💰</div>
+          <h3 class="font-bold text-base mb-2">Экономия до 60%</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Помогаем купить значительно дешевле рыночной цены</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition-all">
+          <div class="text-4xl mb-4">📄</div>
+          <h3 class="font-bold text-base mb-2">Все документы</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Полное юридическое сопровождение сделки</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition-all">
+          <div class="text-4xl mb-4">🚚</div>
+          <h3 class="font-bold text-base mb-2">Доставка по России</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Привезём автомобиль в любую точку России под ключ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-20 text-center">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold text-gray-900 mb-14">Отзывы наших клиентов</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+
+        <div class="bg-white border border-gray-100 rounded-2xl p-7 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all">
+          <p class="text-yellow-400 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-600 text-sm leading-relaxed italic mb-4">«Купил автомобиль на 55% дешевле рыночной цены. Всё прошло быстро и безопасно. Рекомендую!»</p>
+          <span class="text-xs text-gray-400 font-semibold">— Алексей М., Москва</span>
+        </div>
+
+        <div class="bg-white border border-gray-100 rounded-2xl p-7 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all">
+          <p class="text-yellow-400 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-600 text-sm leading-relaxed italic mb-4">«Менеджеры помогли подобрать именно тот автомобиль, который мне был нужен. Доставили в срок.»</p>
+          <span class="text-xs text-gray-400 font-semibold">— Марина К., Казань</span>
+        </div>
+
+        <div class="bg-white border border-gray-100 rounded-2xl p-7 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all">
+          <p class="text-yellow-400 text-xl mb-4">★★★★★</p>
+          <p class="text-gray-600 text-sm leading-relaxed italic mb-4">«Отличный сервис! Сэкономил более 400 000 рублей по сравнению с дилерами. Спасибо!»</p>
+          <span class="text-xs text-gray-400 font-semibold">— Дмитрий В., Самара</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="py-20 text-center bg-gradient-to-br from-red-600 to-red-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold text-white mb-3">Оставьте заявку — мы перезвоним!</h2>
+      <p class="text-red-100 mb-10">Бесплатная консультация. Ответим в течение 30 минут.</p>
+
+      <form id="contact-form" class="flex flex-col sm:flex-row items-center justify-center gap-3 flex-wrap">
+        <input id="name" type="text" placeholder="Ваше имя" required
+          class="px-5 py-4 rounded-lg text-sm font-medium w-60 outline-none shadow focus:shadow-lg transition-shadow bg-white" />
+        <input id="phone" type="tel" placeholder="Ваш телефон" required
+          class="px-5 py-4 rounded-lg text-sm font-medium w-60 outline-none shadow focus:shadow-lg transition-shadow bg-white" />
+        <button type="submit"
+          class="bg-white text-red-600 hover:bg-red-50 active:scale-95 font-bold text-sm px-9 py-4 rounded-lg shadow transition-all cursor-pointer">
+          Отправить заявку
+        </button>
+      </form>
+
+      <div class="flex gap-8 justify-center mt-8 flex-wrap">
+        <a href="tel:+78352675252" class="text-white text-lg font-bold hover:text-red-100 transition-colors">+7 (8352) 67-52-52</a>
+        <a href="tel:+79279971242" class="text-white text-lg font-bold hover:text-red-100 transition-colors">+7 (927) 997-12-42</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 py-7">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between gap-4 flex-wrap">
+      <img src="./images/logo.png" alt="Car Market" class="w-10 h-10 object-contain brightness-0 invert" />
+      <p class="text-gray-500 text-sm">© 2024 Car Market. Все права защищены.</p>
+      <img src="./images/socials.png" alt="Socials" class="w-20 object-contain brightness-0 invert" />
+    </div>
+  </footer>
+
+  <div id="modal-overlay"
+    class="modal-overlay fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-[100] opacity-0 pointer-events-none">
+    <div id="modal-box" class="modal-box bg-white rounded-2xl p-10 w-full max-w-md relative shadow-2xl scale-90">
+      <button id="modal-close"
+        class="absolute top-4 right-4 w-8 h-8 bg-gray-100 hover:bg-gray-200 rounded-full flex items-center justify-center text-sm cursor-pointer transition-colors">✕</button>
+      <h3 class="text-2xl font-extrabold mb-1">Оставить заявку</h3>
+      <p class="text-gray-400 text-sm mb-6">Мы перезвоним в течение 30 минут</p>
+      <form id="modal-form" class="flex flex-col gap-4">
+        <input type="text" id="modal-name" placeholder="Ваше имя" required
+          class="border border-gray-200 focus:border-red-500 rounded-lg px-4 py-3 text-sm outline-none transition-colors" />
+        <input type="tel" id="modal-phone" placeholder="Ваш телефон" required
+          class="border border-gray-200 focus:border-red-500 rounded-lg px-4 py-3 text-sm outline-none transition-colors" />
+        <button type="submit"
+          class="bg-red-600 hover:bg-red-700 active:scale-95 text-white font-semibold py-4 rounded-lg shadow-lg shadow-red-200 transition-all cursor-pointer">
+          Отправить
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast"
+    class="toast fixed bottom-8 left-1/2 -translate-x-1/2 translate-y-4 bg-gray-900 text-white text-sm font-medium px-7 py-4 rounded-full shadow-2xl opacity-0 pointer-events-none z-[200] whitespace-nowrap">
+  </div>
+
+  <script>
+    const overlay = document.getElementById('modal-overlay');
+    const box     = document.getElementById('modal-box');
+
+    function openModal() {
+      overlay.classList.remove('opacity-0','pointer-events-none');
+      box.classList.remove('scale-90');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      overlay.classList.add('opacity-0','pointer-events-none');
+      box.classList.add('scale-90');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('hero-cta').addEventListener('click', openModal);
+    document.getElementById('services-cta').addEventListener('click', openModal);
+    document.getElementById('modal-close').addEventListener('click', closeModal);
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
+
+    document.getElementById('modal-form').addEventListener('submit', e => {
+      e.preventDefault(); closeModal(); toast('Заявка отправлена! Мы свяжемся с вами скоро.');
+    });
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault(); toast('Заявка отправлена! Мы свяжемся с вами скоро.'); e.target.reset();
+    });
+
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('opacity-0','translate-y-4','pointer-events-none');
+      setTimeout(() => { t.classList.add('opacity-0','translate-y-4'); }, 3500);
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const el = document.querySelector(a.getAttribute('href'));
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+  </script>
+
+</body>
+</html>
